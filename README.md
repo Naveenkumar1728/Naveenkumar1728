@@ -1,4 +1,4 @@
-# Hi, I'm Naveen Kumar Palani 👋
+# Hi, I'm Naveen kumar Palani 👋
 
 Independent researcher from Chennai, India, working on **how a sense of self forms in minds and machines**.
 I start with imagination and finish with evidence: every experiment gets its pass/fail bar written down before it runs, and failures are reported as carefully as passes.
